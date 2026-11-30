@@ -1,6 +1,6 @@
 varad here
 
-love eating and making chips.
+love eating and designing chips.
 
 if it has a pcb, i probably want to touch it.
 
